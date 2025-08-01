@@ -1,0 +1,16 @@
+venv
+.env
+frontend
+bot.log
+dir_structure.py
+market_api.log
+market_pdfs
+/__pycache__
+Backup
+/temp_pdfs
+individual.
+local.sh
+routers/__pycache__
+pdf_generator/__pycache__
+database/__pycache__
+data/__pycache__
